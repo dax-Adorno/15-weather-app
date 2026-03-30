@@ -1,0 +1,10 @@
+
+`.gitignore`:
+
+```gitignore id="jlwm2y"
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
